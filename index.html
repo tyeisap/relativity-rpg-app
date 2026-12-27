@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>相対論RPG</title>
-<meta name="description" content="特殊相対性理論を証明で攻略する、ドット絵のダンジョンRPG（第1層テスト版）">
+<meta name="description" content="相対論の講義14回を、証明しながら上る。ドット絵のダンジョンRPG（全14層）">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0b0918">
 <meta name="mobile-web-app-capable" content="yes">
@@ -14,29 +14,30 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="assets/index-C7G7hCdg.css">
-<script type="module" src="assets/index-BxwZVazn.js"></script>
+<link rel="stylesheet" href="assets/index-DfM999Sx.css">
+<script type="module" src="assets/index-GFiOAus8.js"></script>
 </head>
 <body>
 <main>
-    <header><span id="hud"></span><button id="mute" aria-label="音のオンオフ">♪</button><button id="menu">メニュー</button></header>
-    <div id="hpbar"><div></div></div>
-    <div id="map"></div>
-    <p id="msg"></p>
-    <p id="sets"></p>
-    <div id="maze"></div>
-    <div id="gear"></div>
-    <div id="bag"></div>
+    <header id="hud"></header>
+    <div id="hpbar"><span></span><div><i></i></div></div>
+    <div id="time"><div></div></div>
+    <div id="stage"><div id="map"></div><canvas id="mini" width="40" height="36" aria-label="地図を開く"></canvas><p id="buffs"></p><p id="msg" aria-live="polite"></p></div>
+    <div id="side" hidden></div>
     <div id="pad">
+      <button id="bag" class="corner"></button>
       <button data-key="ArrowUp" aria-label="上へ">▲</button>
+      <button id="chartb" class="corner"></button>
       <button data-key="ArrowLeft" aria-label="左へ">◀</button>
       <button data-key="Wait" aria-label="その場で待つ">待つ</button>
       <button data-key="ArrowRight" aria-label="右へ">▶</button>
+      <button id="noteb" class="corner"></button>
       <button data-key="ArrowDown" aria-label="下へ">▼</button>
+      <button id="menub" class="corner"></button>
     </div>
   </main>
-  <div id="panel" hidden></div>
   <div id="title" hidden></div>
+  <div id="panel" hidden></div>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});</script>
 </body>
 </html>

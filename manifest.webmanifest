@@ -1,7 +1,7 @@
 {
  "name": "相対論RPG",
  "short_name": "相対論RPG",
- "description": "特殊相対性理論を証明で攻略するダンジョンRPG",
+ "description": "相対論の講義14回を、証明しながら上るダンジョンRPG",
  "lang": "ja",
  "id": "./",
  "start_url": "./",
